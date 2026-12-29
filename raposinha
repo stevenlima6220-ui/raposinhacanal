@@ -2,17 +2,17 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://t.me/Raapozinnha_bot?start=start",
+      "destination": "t.me/gabyziiinhaofc_bot?start=start",
       "permanent": false
     },
     {
       "source": "/vip",
-      "destination": "https://t.me/Raapozinnha_bot?start=start",
+      "destination": "t.me/gabyziiinhaofc_bot?start=start",
       "permanent": false
     },
     {
       "source": "/:codigo((?!next|api|favicon|robots|sitemap)[A-Za-z0-9-]{1,64})",
-      "destination": "https://t.me/Raapozinnha_bot?start=:codigo",
+      "destination": "t.me/gabyziiinhaofc_bot?start=:codigo",
       "permanent": false
     }
   ]
